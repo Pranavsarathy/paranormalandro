@@ -1,0 +1,21 @@
+# Unreal Engine 5 generated / cache folders
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Backups/
+
+# IDE & OS files
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.user
+Thumbs.db
+Desktop.ini
